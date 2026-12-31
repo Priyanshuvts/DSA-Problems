@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0084-largest-rectangle-in-histogram) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0045-jump-game-ii) |
+| [0063-unique-paths-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0115-distinct-subsequences](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0198-house-robber) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [1020-number-of-enclaves](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Bidirectional Search
