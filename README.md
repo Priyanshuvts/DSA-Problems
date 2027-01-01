@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1289-minimum-falling-path-sum-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1991-find-the-middle-index-in-array](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Priyanshuvts/DSA-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2239-find-closest-number-to-zero](https://github.com/Priyanshuvts/DSA-Problems/tree/master/2239-find-closest-number-to-zero) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0931-minimum-falling-path-sum) |
+| [1289-minimum-falling-path-sum-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1289-minimum-falling-path-sum-ii) |
 ## Enumeration
 |  |
 | ------- |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/Priyanshuvts/DSA-Problems/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1289-minimum-falling-path-sum-ii](https://github.com/Priyanshuvts/DSA-Problems/tree/master/1289-minimum-falling-path-sum-ii) |
 ## Bidirectional Search
 |  |
 | ------- |
